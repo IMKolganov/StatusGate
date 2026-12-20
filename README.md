@@ -18,6 +18,7 @@ StatusGate helps teams publish transparent health information for their products
 
 - HTTP / JSON / XML health checks
 - **OpenVPN** and **Xray**: paste config, connect, probe through tunnel/proxy, show network details (IP, exit IP, DNS, latency)
+- **OpenVPN transport** uses WSS when the service has an **OpenVPN WSS proxy URL**, and connects directly using the profile otherwise. DataGate import selects WSS when the VPN manager offers a proxy. Re-run import to update existing services.
 - VPN **throughput**: download + upload through the tunnel, plus a host WAN baseline for comparison (tunnel status page charts)
 - Continuous in-tunnel ping (gateway + internet path) for persistent OpenVPN sessions
 - Background worker with configurable poll intervals

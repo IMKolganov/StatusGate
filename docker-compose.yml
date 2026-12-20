@@ -25,6 +25,9 @@ services:
       - NET_ADMIN
       # Required for persistent OpenVPN: ip netns add mounts /run/netns
       - SYS_ADMIN
+    security_opt:
+      # On-demand WSS checks keep the VPN routes in a separate network namespace.
+      - apparmor:unconfined
     devices:
       - /dev/net/tun:/dev/net/tun
     ports:
