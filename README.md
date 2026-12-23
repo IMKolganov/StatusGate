@@ -77,7 +77,7 @@ docker compose up -d --build
 
 ```bash
 cd ~/StatusGate
-git pull --ff-only origin feature/public-tunnel-live-chart
+git pull --ff-only origin main
 git submodule update --init --recursive
 
 # Backend tests (compose + db). Failures stop the deploy if you use `&&`.

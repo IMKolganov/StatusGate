@@ -6,7 +6,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-BRANCH="${1:-feature/public-tunnel-live-chart}"
+BRANCH="${1:-main}"
 SKIP_TESTS="${SKIP_TESTS:-0}"
 
 echo "==> Pull ${BRANCH}"
